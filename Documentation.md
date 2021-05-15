@@ -2852,7 +2852,6 @@ limit | INTEGER | Defoult: 1, No interval: 0, Step: 1
 }
 ```
 
-</details>
 
 ```
 order.update
